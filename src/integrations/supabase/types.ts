@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.17"
   }
   public: {
     Tables: {
@@ -29,6 +29,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           address: string
           city: string
@@ -69,6 +70,7 @@ export type Database = {
           slug: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -100,6 +102,7 @@ export type Database = {
           tint: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -136,6 +139,7 @@ export type Database = {
           updated_at: string
           vendor: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           category?: string
@@ -175,6 +179,7 @@ export type Database = {
           unit_price: number
           variant_label: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description: string
@@ -221,6 +226,7 @@ export type Database = {
           subtotal: number
           total: number
         }
+        ComputedFields: never
         Insert: {
           bill_to_address?: string | null
           bill_to_email?: string | null
@@ -273,6 +279,7 @@ export type Database = {
           variant_id: string | null
           variant_label: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -329,6 +336,7 @@ export type Database = {
           order_id: string
           to_status: string
         }
+        ComputedFields: never
         Insert: {
           changed_by?: string | null
           created_at?: string
@@ -387,6 +395,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_email?: string | null
@@ -459,6 +468,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           created_at?: string
@@ -500,6 +510,7 @@ export type Database = {
           sort_order: number
           url: string
         }
+        ComputedFields: never
         Insert: {
           alt?: string | null
           id?: string
@@ -534,6 +545,7 @@ export type Database = {
           product_id: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           id?: string
           layer: string
@@ -570,6 +582,7 @@ export type Database = {
           sort_order: number
           stock: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -638,6 +651,7 @@ export type Database = {
           weight_grams: number | null
           width_cm: number | null
         }
+        ComputedFields: never
         Insert: {
           badge?: string | null
           brand?: string | null
@@ -735,6 +749,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -765,6 +780,7 @@ export type Database = {
           resulting_stock: number
           variant_id: string
         }
+        ComputedFields: never
         Insert: {
           change: number
           created_at?: string
